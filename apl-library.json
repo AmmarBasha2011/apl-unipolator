@@ -1,0 +1,20 @@
+{
+  "name": "unipolator",
+  "package": "unipolator",
+  "version": "1.0.0",
+  "title": "مكتبة unipolator — مكتبة unipolator للغة APL للغة APL",
+  "description": "مكتبة unipolator للغة APL. كلمات عربية للغة APL تلف حزمة unipolator.",
+  "entry": "unipolator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unipolator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unipolator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unipolator"
+}
