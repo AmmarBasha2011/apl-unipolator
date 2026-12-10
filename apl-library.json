@@ -3,7 +3,7 @@
  "package": "unipolator",
  "version": "1.0.0",
  "title": "مكتبة unipolator للغة APL",
- "description": "مكتبة unipolator للغة APL. كلمات عربية للغة APL تلف حزمة unipolator.",
+ "description": "الاستيفاء الأحادي متعدد الأبعاد بأسماء عربية: الهاملتونيان والنواقل.",
  "entry": "unipolator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
